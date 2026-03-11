@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}
+  Ленты записей
+{% endblock %}
+{% block content %}
+  <h1 class="mb-5">Ленты записей</h1>
+  {% for post in post_list %}
+    <article class="mb-5">  
+      {% include "post_card.html" %}
+    </article>   
+  {% endfor %}
+{% endblock %}
